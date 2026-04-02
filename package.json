@@ -1,0 +1,19 @@
+{
+  "name": "passgen-cli",
+  "version": "1.0.0",
+  "description": "A CLI tool to generate cryptographically secure passwords with clipboard support",
+  "main": "lib/generator.js",
+  "bin": {
+    "passgen": "./bin/passgen.js"
+  },
+  "scripts": {
+    "start": "node bin/passgen.js",
+    "test": "node test/generator.test.js"
+  },
+  "keywords": ["password", "generator", "cli", "security", "crypto"],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
